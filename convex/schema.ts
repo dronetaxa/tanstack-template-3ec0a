@@ -2,14 +2,12 @@ import { defineSchema, defineTable } from "convex/server";
 import { v } from "convex/values";
 
 export default defineSchema({
-  conversations: defineTable({
+  predictions: defineTable({
     title: v.string(),
-    messages: v.array(
-      v.object({
-        id: v.string(),
-        role: v.union(v.literal("user"), v.literal("assistant")),
-        content: v.string(),
-      })
-    ),
+    description: v.string(),
+    category: v.string(),
+    odds: v.optional(v.number()),
+    confidence: v.optional(v.number()),
+    status: v.string(), // "open", "closed", "resolved"
   }),
 });
