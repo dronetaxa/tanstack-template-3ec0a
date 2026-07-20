@@ -15,7 +15,7 @@ function HomePage() {
           <div className="relative">
             <p className="worldcup-kicker inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs uppercase tracking-[0.2em]">
               <Trophy className="h-4 w-4" />
-              2026 FIFA World Cup Astrology Predictions
+              2030 FIFA World Cup Astrology Predictions
             </p>
             <h1 className="worldcup-title mt-6 text-4xl font-semibold leading-tight tracking-tight md:text-6xl">
               One Prediction. One Winner.
@@ -24,7 +24,7 @@ function HomePage() {
               There is only one prediction here, but it is sure.
             </p>
             <p className="worldcup-callout mt-4 max-w-3xl text-xl font-semibold text-white">
-              Spain to win the 2026 FIFA World Cup.
+              Spain to win the 2030 FIFA World Cup.
             </p>
             <div className="relative mt-8 grid gap-4 md:grid-cols-3">
               <article className="worldcup-stat rounded-2xl p-6">
@@ -68,7 +68,7 @@ function HomePage() {
         <section className="worldcup-section mt-8 rounded-3xl p-6 md:p-8">
           <h3 className="text-xl font-semibold text-white">Prediction Statement</h3>
           <p className="mt-3 leading-7 text-emerald-100/90">
-            This page contains one football astrology prediction only: Spain to win the 2026 FIFA World Cup.
+            This page contains one football astrology prediction only: Spain to win the 2030 FIFA World Cup.
           </p>
         </section>
       </div>

@@ -22,10 +22,10 @@ export const Route = createRootRoute({
       {
         name: 'description',
         content:
-          '2026 FIFA World Cup astrology prediction page with one sure pick: Spain to win, plus site sale contact details.',
+          '2030 FIFA World Cup astrology prediction page with one sure pick: Spain to win, plus site sale contact details.',
       },
       {
-        title: '2026 FIFA World Cup Astrology Predictions',
+        title: '2030 FIFA World Cup Astrology Predictions',
       },
     ],
     links: [

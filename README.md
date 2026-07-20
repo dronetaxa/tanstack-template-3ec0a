@@ -4,7 +4,7 @@ This is a predictions page for UkrVisaUSA, built with React, TanStack Router, an
 
 ## Features
 
-- **Astrology Predictions**: A visually stunning dashboard for 2026 predictions.
+- **Astrology Predictions**: A visually stunning dashboard for 2030 predictions.
 - **Responsive Design**: Built with Tailwind CSS for mobile and desktop.
 - **Modern Stack**: Uses TanStack Start and Vite.
 
